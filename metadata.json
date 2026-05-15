@@ -1,0 +1,6 @@
+{
+  "name": "Veritas — Forensic Engine",
+  "description": "High-fidelity forensic engine for detecting hallucinations, structural anomalies, and synthetic logic in multi-lingual documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
